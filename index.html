@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <div class="player-header">
+            <h1>🎵 Music Player</h1>
+            <p>Your favorite songs, one click away</p>
+        </div>
+ 
+        <!-- ALBUM ART -->
+        <div class="album-art" id="albumArt">
+            <i class="fas fa-music"></i>
+        </div>
+ 
+        <!-- SONG INFORMATION -->
+        <div class="song-info">
+            <div class="song-title" id="songTitle">Midnight Dreams</div>
+            <div class="song-artist" id="songArtist">Luna Aurora</div>
+            <div class="song-duration">Total: <span id="totalDuration">3:45</span></div>
+        </div>
+ 
+        <!-- PROGRESS BAR -->
+        <div class="progress-container">
+            <div class="progress-bar-wrapper">
+                <span class="time" id="currentTime">0:00</span>
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <span class="time" id="duration">3:45</span>
+            </div>
+        </div>
+ 
+        <!-- CONTROL BUTTONS -->
+        <div class="controls">
+            <button class="control-btn" id="prevBtn" title="Previous Song">
+                <i class="fas fa-step-backward"></i>
+            </button>
+            <button class="control-btn play-btn" id="playBtn" title="Play/Pause">
+                <i class="fas fa-play"></i>
+            </button>
+            <button class="control-btn" id="nextBtn" title="Next Song">
+                <i class="fas fa-step-forward"></i>
+            </button>
+        </div>
+ 
+        <!-- VOLUME CONTROL -->
+        <div class="volume-control">
+            <span class="volume-icon">
+                <i class="fas fa-volume-up"></i>
+            </span>
+            <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="70" title="Volume">
+            <span class="volume-display" id="volumeDisplay">70%</span>
+        </div>
+ 
+        <!-- PLAYLIST -->
+        <div class="playlist-section">
+            <div class="playlist-header">
+                <h2>Playlist</h2>
+                <label class="autoplay-toggle" title="Enable autoplay">
+                    <input type="checkbox" id="autoplayCheckbox">
+                    <span>Autoplay</span>
+                </label>
+            </div>
+            <div class="playlist" id="playlist"></div>
+        </div>
+    </div>
+ 
+    <script src="script.js"></script>
+</body>
+</html>
